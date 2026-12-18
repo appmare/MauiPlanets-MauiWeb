@@ -9,7 +9,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\MauiPlanets\MauiPlanets.csproj" />
-    <PackageReference Include="AppMare.MauiWeb" Version="1.0.8" />
+    <PackageReference Include="AppMare.MauiWeb" Version="1.0.9" />
   </ItemGroup>
 
   <ItemGroup>
