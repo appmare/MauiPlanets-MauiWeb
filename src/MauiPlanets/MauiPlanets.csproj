@@ -2,7 +2,7 @@
 
 	<PropertyGroup>
 		<TargetFrameworks>net11.0;net11.0-android;net11.0-ios;net11.0-maccatalyst</TargetFrameworks>
-		<!-- The phone and desktop heads are apps; plain net11.0 is the library the MauiWeb host references. -->
+		<!-- The phone and desktop heads are apps; plain net11.0 is the library the Mauneo host references. -->
 		<OutputType Condition="'$(TargetFramework)' != 'net11.0'">Exe</OutputType>
 		<Nullable>disable</Nullable>
 		<RootNamespace>MauiPlanets</RootNamespace>
